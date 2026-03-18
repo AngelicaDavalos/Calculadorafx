@@ -24,17 +24,17 @@
                   <Font name="Broadway" size="16.0" />
                </font>
             </Button>
-            <Button layoutX="149.0" layoutY="173.0" mnemonicParsing="false" text="Resta" textFill="#48bcd3">
+            <Button layoutX="149.0" layoutY="173.0" mnemonicParsing="false" onAction="#onRestarClick" text="Resta" textFill="#48bcd3">
                <font>
                   <Font name="Broadway" size="16.0" />
                </font>
             </Button>
-            <Button layoutX="118.0" layoutY="247.0" mnemonicParsing="false" prefHeight="29.0" prefWidth="149.0" text="Multiplicacion" textFill="#a11616">
+            <Button layoutX="118.0" layoutY="247.0" mnemonicParsing="false" onAction="#onMultiplicaClick" prefHeight="29.0" prefWidth="149.0" text="Multiplicacion" textFill="#a11616">
                <font>
                   <Font name="Broadway" size="16.0" />
                </font>
             </Button>
-            <Button layoutX="259.0" layoutY="173.0" mnemonicParsing="false" text="Divicion" textFill="#347237">
+            <Button layoutX="259.0" layoutY="173.0" mnemonicParsing="false" onAction="#onDividirClick" text="Divicion" textFill="#347237">
                <font>
                   <Font name="Broadway" size="16.0" />
                </font>
