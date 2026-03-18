@@ -16,6 +16,10 @@ public class HelloController {
 
     @FXML
     protected void onSumarClick() {
+        if (txtNumero1.getText().equals("0") || txtNumero2.getText().equals("0")) {
+            lblResultado.setText("No se permite ingresar 0");
+            return;
+        }
         double num1=Double.parseDouble(txtNumero1.getText());
         double num2=Double.parseDouble(txtNumero2.getText());
         double resultado=num1+num2;
@@ -25,24 +29,38 @@ public class HelloController {
     }
     @FXML
     protected void onRestarClick(){
+
         double num1=Double.parseDouble(txtNumero1.getText());
         double num2=Double.parseDouble(txtNumero2.getText());
         double resultado=num1-num2;
-
+        if (num1 ==0 || num2 ==0) {
+            lblResultado.setText("No se permite ingresar 0");
+            return;
+        }
 
         lblResultado.setText("El resultado es : "+resultado);
     }
     @FXML
     protected void onMultiplicaClick(){
+
         double num1=Double.parseDouble(txtNumero1.getText());
         double num2=Double.parseDouble(txtNumero2.getText());
-        double resultado=num1*num2;
+        if (num1 ==0 || num2 ==0) {
+            lblResultado.setText("No se permite ingresar 0");
+
+        }else{ double resultado=num1*num2;
 
 
-        lblResultado.setText("El resultado es : "+resultado);
+            lblResultado.setText("El resultado es : "+resultado);
+        }
     }
+
     @FXML
     protected void onDividirClick(){
+        if (txtNumero1.getText().equals("0") || txtNumero2.getText().equals("0")) {
+            lblResultado.setText("No se permite ingresar 0");
+            return;
+        }
         double num1=Double.parseDouble(txtNumero1.getText());
         double num2=Double.parseDouble(txtNumero2.getText());
         double resultado=num1/num2;
