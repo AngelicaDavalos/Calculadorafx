@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="350.0" prefWidth="425.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="utez.edu.mx.operaciones.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Pane prefHeight="290.0" prefWidth="385.0">
+         <children>
+            <TextField fx:id="txtNumero1" layoutX="14.0" layoutY="66.0" />
+            <TextField fx:id="txtNumero2" layoutX="203.0" layoutY="66.0" />
+            <Label fx:id="lblResultado" layoutX="123.0" layoutY="117.0" text="Resultado" textFill="#897fd0">
+               <font>
+                  <Font name="Bookman Old Style Bold Italic" size="23.0" />
+               </font>
+            </Label>
+            <Button layoutX="23.0" layoutY="173.0" mnemonicParsing="false" onAction="#onSumarClick" text="Sumar" textFill="#e8a5ee">
+               <font>
+                  <Font name="Broadway" size="16.0" />
+               </font>
+            </Button>
+            <Button layoutX="149.0" layoutY="173.0" mnemonicParsing="false" text="Resta" textFill="#48bcd3">
+               <font>
+                  <Font name="Broadway" size="16.0" />
+               </font>
+            </Button>
+            <Button layoutX="118.0" layoutY="247.0" mnemonicParsing="false" prefHeight="29.0" prefWidth="149.0" text="Multiplicacion" textFill="#a11616">
+               <font>
+                  <Font name="Broadway" size="16.0" />
+               </font>
+            </Button>
+            <Button layoutX="259.0" layoutY="173.0" mnemonicParsing="false" text="Divicion" textFill="#347237">
+               <font>
+                  <Font name="Broadway" size="16.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+   </children>
+</VBox>
